@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Marks Calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<main class="calculator">
+  <h1>Student Marks Calculator</h1>
+  <p>Enter marks for five subjects (each subject is out of 100).</p>
+  <form id="marksForm">
+    <label for="studentName">Student Name</label>
+    <input id="studentName" type="text" placeholder="Enter student name" required>
+    <div class="marks-grid">
+      <div><label for="sub1">English</label><input id="sub1" type="number" min="0" max="100" required></div>
+      <div><label for="sub2">Mathematics</label><input id="sub2" type="number" min="0" max="100" required></div>
+      <div><label for="sub3">Computer</label><input id="sub3" type="number" min="0" max="100" required></div>
+      <div><label for="sub4">Physics</label><input id="sub4" type="number" min="0" max="100" required></div>
+      <div><label for="sub5">Chemistry</label><input id="sub5" type="number" min="0" max="100" required></div>
+    </div>
+    <button type="submit">Calculate Result</button>
+  </form>
+  <section id="result" class="result" aria-live="polite"></section>
+</main>
+</body>
+</html>
